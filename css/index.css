@@ -1,0 +1,23 @@
+a{
+    color: inherit;
+}
+
+#games{
+    color: blue;
+    font-size: xx-large;
+    font-family:cursive;
+}
+
+html{
+    background: linear-gradient(90deg,rgb(0, 0, 0) 0%, rgb(61, 99, 77) 50%, rgb(0, 0, 0) 100%);
+}
+
+header{
+    font-size:xx-large;
+    color: rgb(0, 0, 0);
+    font-family:cursive;
+}
+
+#Retrobowl{
+    color: burlywood;
+}
